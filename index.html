@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>我的简单网站</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div class="logo">MySite</div>
+      <nav class="nav">
+        <a href="#hero">首页</a>
+        <a href="#features">特点</a>
+        <a href="#contact">联系我</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <h1>一个简单又好看的小网站</h1>
+          <p>这是一个可以直接使用、也方便你自己修改的网页模板。适合作为个人主页、作品集或项目介绍页。</p>
+          <div class="hero-actions">
+            <button id="learnMoreBtn" class="btn primary">了解更多</button>
+            <a href="#contact" class="btn ghost">联系我</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h2>今天就开始</h2>
+          <p>你可以在编辑器中修改文字、颜色和布局，几分钟就能做出属于自己的网站。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <h2 class="section-title">网站特点</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>简洁结构</h3>
+            <p>只有少量文件：HTML + CSS + JS，方便理解和修改。</p>
+          </div>
+          <div class="card">
+            <h3>自适应布局</h3>
+            <p>在电脑和手机上都能有不错的展示效果，无需复杂框架。</p>
+          </div>
+          <div class="card">
+            <h3>易于扩展</h3>
+            <p>你可以很容易地增加新板块，比如作品集、博客列表等。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container two-column">
+        <div>
+          <h2 class="section-title">如何修改这个网站？</h2>
+          <ul class="list">
+            <li>在 <code>index.html</code> 中修改标题、文字内容。</li>
+            <li>在 <code>styles.css</code> 中调整颜色、字体和布局。</li>
+            <li>在 <code>script.js</code> 中添加交互效果。</li>
+          </ul>
+        </div>
+        <div class="note-card">
+          <h3>小提示</h3>
+          <p>如果你使用 VS Code 或 Cursor，保存文件后直接在浏览器中刷新即可看到最新效果。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">联系我</h2>
+        <p class="section-subtitle">把这里当作“联系方式”区域，你可以改成邮箱、微信二维码、社交媒体链接等。</p>
+        <form class="contact-form" onsubmit="return false;">
+          <div class="form-row">
+            <div class="form-field">
+              <label for="name">你的名字</label>
+              <input type="text" id="name" placeholder="请输入名字" />
+            </div>
+            <div class="form-field">
+              <label for="email">邮箱</label>
+              <input type="email" id="email" placeholder="example@mail.com" />
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="message">留言</label>
+            <textarea id="message" rows="4" placeholder="想说点什么..."></textarea>
+          </div>
+          <button class="btn primary" id="fakeSubmitBtn">发送（演示用，不会真正提交）</button>
+          <p class="form-tip">如需真发送功能，可以后续接上后端或第三方表单服务。</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <button class="back-to-top" id="backToTopBtn" aria-label="返回顶部">↑</button>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <span>© <span id="year"></span> 我的简单网站</span>
+      <span class="footer-note">你可以自由修改这里的文字。</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
